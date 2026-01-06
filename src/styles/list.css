@@ -1,0 +1,226 @@
+.contact-list-container {
+  width: 100%;
+}
+.bulk-actions {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-bulk-delete {
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 0.625rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-bulk-delete:hover {
+  background-color: #2563eb;
+}
+
+.btn-bulk-delete:active {
+  background-color: #1d4ed8;
+}
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #6b7280;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.contacts-table thead {
+  background-color: #f9fafb;
+}
+
+.contacts-table th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.contacts-table th:first-child {
+  width: 3rem;
+  text-align: center;
+}
+
+.contacts-table th:last-child {
+  width: 10rem;
+  text-align: center;
+}
+
+.contacts-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.contacts-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.contacts-table tbody tr.selected {
+  background-color: #eff6ff;
+}
+
+.contacts-table td {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #1f2937;
+  vertical-align: middle;
+  border: 1px solid #e5e7eb;
+}
+
+.contacts-table td:first-child {
+  text-align: center;
+}
+
+.contacts-table td:last-child {
+  text-align: center;
+}
+
+/* Checkbox Styles */
+.contacts-table input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-edit,
+.btn-delete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  color: inherit;
+}
+
+.btn-edit {
+  color: #3b82f6;
+}
+
+.btn-edit:hover {
+  background-color: #eff6ff;
+}
+
+.btn-edit:active {
+  background-color: #dbeafe;
+}
+
+.btn-delete {
+  color: #ef4444;
+}
+
+.btn-delete:hover {
+  background-color: #fef2f2;
+}
+
+.btn-delete:active {
+  background-color: #fee2e2;
+}
+
+.btn-edit svg,
+.btn-delete svg {
+  flex-shrink: 0;
+}
+
+.btn-edit span,
+.btn-delete span {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .contacts-table {
+    font-size: 0.8125rem;
+  }
+
+  .contacts-table th,
+  .contacts-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contacts-table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .contacts-table thead,
+  .contacts-table tbody,
+  .contacts-table tr,
+  .contacts-table th,
+  .contacts-table td {
+    display: block;
+  }
+
+  .contacts-table thead {
+    display: none;
+  }
+
+  .contacts-table tr {
+    margin-bottom: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 1rem;
+    background-color: #ffffff;
+  }
+
+  .contacts-table td {
+    padding: 0.5rem 0;
+    text-align: left !important;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .contacts-table td:before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6b7280;
+    display: inline-block;
+    width: 100px;
+    margin-right: 0.5rem;
+  }
+
+  .contacts-table td:last-child {
+    border-bottom: none;
+  }
+
+  .action-buttons {
+    justify-content: flex-start;
+    margin-top: 0.5rem;
+  }
+}
